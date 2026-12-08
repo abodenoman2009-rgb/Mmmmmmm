@@ -1,0 +1,6 @@
+{
+  "name": "AI Virtual Try-On",
+  "description": "Luxury AI Virtual Try-On atelier with multi-stage human parsing, garment extraction, cross-gender tailoring, and real-time fitting comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
